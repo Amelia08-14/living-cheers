@@ -32,6 +32,18 @@
       "regex": "^(?!/_next)/catalogue/portugal(?:/(fauteuil-.*|table-.*|cleaning-pro|protecting-spray))(?:/)?$"
     },
     {
+      "source": "/catalogue/suisse/:slug(matelas-.*|oreiller-.*|lit-.*)",
+      "destination": "/catalogue/4/:slug",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/catalogue/suisse(?:/(matelas-.*|oreiller-.*|lit-.*))(?:/)?$"
+    },
+    {
+      "source": "/catalogue/belgique/:slug(sunshine|samourai|parme|venise)",
+      "destination": "/catalogue/5/:slug",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/catalogue/belgique(?:/(sunshine|samourai|parme|venise))(?:/)?$"
+    },
+    {
       "source": "/catalogue/:pays(portugal|suisse|belgique)/:rest*",
       "destination": "/catalogue",
       "statusCode": 308,

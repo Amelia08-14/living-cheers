@@ -11,7 +11,7 @@ import styles from './catalogue.module.css';
 export const metadata: Metadata = {
   title: 'Nos catalogues',
   description:
-    'Les 3 catalogues Living Cheers : canapés d’angle et méridiennes, canapés et ensembles, fauteuils relax. Fabriqués au Portugal.',
+    'Les 5 catalogues Living Cheers : canapés d’angle et méridiennes, canapés et ensembles, fauteuils relax, literie et fauteuils massants.',
   alternates: { canonical: '/catalogue' },
 };
 
@@ -23,11 +23,11 @@ export default function CataloguePage() {
         <section className={`wrap ${styles.intro}`}>
           <p className="eyebrow">Catalogue · {PRODUCT_COUNT} modèles</p>
           <h1 className={styles.h1}>
-            Trois catalogues, <em>un même confort.</em>
+            Cinq catalogues, <em>un même confort.</em>
           </h1>
           <p className={styles.lead}>
-            Canapés d’angle, méridiennes, ensembles et fauteuils relax, fabriqués au Portugal. Choisissez un catalogue
-            pour parcourir ses modèles.
+            Canapés et fauteuils relax, literie, fauteuils massants : tout le confort de la maison réuni en cinq
+            catalogues. Choisissez-en un pour parcourir ses modèles.
           </p>
         </section>
 

@@ -1,4 +1,4 @@
-// Photos plein écran (accueil et bandeaux des 3 catalogues), à partir des photos
+// Photos plein écran (accueil et bandeaux des catalogues), à partir des photos
 // téléchargées par `npm run catalogue` (assets-src/catalogue/).
 //   npm run hero
 import sharp from 'sharp';
@@ -15,6 +15,8 @@ const HERO = {
   'catalogue-1': 'produits/angle-80690-1',
   'catalogue-2': 'produits/ensemble-51197-1',
   'catalogue-3': 'produits/fauteuil-71099-1',
+  'catalogue-4': 'produits/lit-omega-1',
+  'catalogue-5': 'produits/parme-2',
 };
 
 await mkdir(OUT, { recursive: true });

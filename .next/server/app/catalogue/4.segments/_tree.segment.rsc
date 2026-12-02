@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/1rt4uszfzfxsl.css","style"]
+:HC["/",""]
+:HL["/_next/static/chunks/24sbg5f6mtfqv.css","style"]
+:HL["/images/hero/catalogue-4-1920.webp","image",{"imageSrcSet":"/images/hero/catalogue-4-960.webp 960w, /images/hero/catalogue-4-1920.webp 1111w","imageSizes":"100vw","fetchPriority":"high"}]
+:HL["/images/logo-light.png","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"catalogue","t":"d","k":"4","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"catalogue","h":131168,"c":"$Q2"}]]
+0:{"b":"pWwtA5m0tIsURIi5k5zK0","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

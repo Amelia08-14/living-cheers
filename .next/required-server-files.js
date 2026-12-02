@@ -356,6 +356,16 @@ self.__SERVER_FILES_MANIFEST={
         "permanent": true
       },
       {
+        "source": "/catalogue/suisse/:slug(matelas-.*|oreiller-.*|lit-.*)",
+        "destination": "/catalogue/4/:slug",
+        "permanent": true
+      },
+      {
+        "source": "/catalogue/belgique/:slug(sunshine|samourai|parme|venise)",
+        "destination": "/catalogue/5/:slug",
+        "permanent": true
+      },
+      {
         "source": "/catalogue/:pays(portugal|suisse|belgique)/:rest*",
         "destination": "/catalogue",
         "permanent": true

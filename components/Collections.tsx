@@ -4,7 +4,7 @@ import CatalogueArch from './catalogue/CatalogueArch';
 import { CATALOGUES } from '@/lib/catalogue';
 import styles from './Collections.module.css';
 
-// Accueil : les 3 catalogues.
+// Accueil : les catalogues.
 export default function Collections() {
   return (
     <section id="collections" className={styles.section}>
@@ -13,7 +13,7 @@ export default function Collections() {
           <div>
             <p className="eyebrow">Nos catalogues</p>
             <h2 className={styles.h2}>
-              Trois catalogues, <em>un seul salon.</em>
+              Cinq catalogues, <em>un seul salon.</em>
             </h2>
           </div>
           <Link href="/catalogue" className={styles.all}>

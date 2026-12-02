@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const banner = heroImage(`catalogue-${catalogue.slug}` as HeroName);
   return {
     title: `${catalogue.name} · ${catalogue.specialty}`,
-    description: `${catalogue.name} Living Cheers : ${catalogue.specialty.toLowerCase()}. ${catalogue.products.length} modèles fabriqués au Portugal.`,
+    description: `${catalogue.name} Living Cheers : ${catalogue.specialty.toLowerCase()}. ${catalogue.products.length} modèles.`,
     alternates: { canonical: `/catalogue/${catalogue.slug}` },
     openGraph: { images: [{ url: banner.src, width: banner.width, height: banner.height }] },
   };

@@ -100,7 +100,7 @@ export default async function ProductPage({ params }: Params) {
             )}
 
             <p className={styles.origin}>
-              {catalogue.name} · Fabriqué au Portugal
+              {catalogue.name} · {catalogue.specialty}
             </p>
           </div>
         </article>
